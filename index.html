@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Password Generator</h1>
+        <p>Create a strong and secure password</p>
+
+        <div class="password-box">
+            <input
+  type="text"
+  id="password"
+  placeholder="Enter your own password or generate one"
+/>
+            <button id="copyBtn">Copy</button>
+        </div>
+        <div class="forgot-password">
+    <a href="#" id="forgotPassword">Forgot Password?</a>
+</div>
+
+        <label>Password Length:
+            <span id="lengthValue">12</span>
+        </label>
+
+        <input type="range" id="length"
+            min="8" max="32" value="12">
+
+        <div class="options">
+            <label><input type="checkbox" id="uppercase" checked> Uppercase (A-Z)</label>
+            <label><input type="checkbox" id="lowercase" checked> Lowercase (a-z)</label>
+            <label><input type="checkbox" id="numbers" checked> Numbers (0-9)</label>
+            <label><input type="checkbox" id="symbols" checked> Symbols (!@#$)</label>
+        </div>
+
+        <div id="strength">Password strength: Not generated</div>
+
+        <button id="generateBtn">Generate Password</button>
+        <p id="message"></p>
+    </div>
+    <div class="save-section">
+    <input
+        type="text"
+        id="websiteName"
+        placeholder="Enter website name (e.g. Gmail)"
+    >
+
+    <button id="saveBtn">Save Password</button>
+</div>
+
+<h3>Saved Passwords</h3>
+<div id="savedPasswords"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
